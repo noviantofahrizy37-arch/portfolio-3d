@@ -1,0 +1,72 @@
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 4rem 6rem;
+  position: relative;
+}
+
+.tag {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--accent2);
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 11vw, 10.5rem);
+  line-height: 0.88;
+  letter-spacing: -0.01em;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.stroke {
+  -webkit-text-stroke: 1px var(--white);
+  color: transparent;
+}
+
+.sub {
+  margin-top: 2rem;
+  max-width: 420px;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--gray2);
+}
+
+.scroll {
+  position: absolute;
+  bottom: 3rem;
+  right: 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+.scrollLine {
+  width: 1px;
+  height: 55px;
+  background: linear-gradient(to bottom, var(--gray), transparent);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; transform: scaleY(1); }
+  50% { opacity: 1; transform: scaleY(1.1); }
+}
+
+@media (max-width: 768px) {
+  .hero { padding: 0 1.5rem 5rem; }
+  .scroll { right: 1.5rem; }
+}

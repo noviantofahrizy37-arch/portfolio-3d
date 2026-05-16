@@ -1,0 +1,123 @@
+.section {
+  min-height: 100vh;
+  padding: 6rem 4rem;
+  position: relative;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  color: var(--accent2);
+  margin-bottom: 1rem;
+}
+
+.sep {
+  width: 50px;
+  height: 1px;
+  background: var(--accent2);
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: 0.92;
+  margin-bottom: 3.5rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 70px 1fr auto;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.item:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.item:hover .arrow {
+  opacity: 1;
+  color: var(--accent2);
+}
+
+.idx {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--gray);
+  letter-spacing: 0.1em;
+}
+
+.projectTitle {
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.4rem;
+}
+
+.desc {
+  font-size: 0.85rem;
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+  max-width: 600px;
+}
+
+.tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.tag {
+  font-size: 0.62rem;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  color: var(--gray);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-family: var(--font-mono);
+  transition: border-color 0.3s, color 0.3s;
+}
+
+.item:hover .tag {
+  border-color: rgba(58, 134, 255, 0.5);
+  color: var(--gray2);
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.year {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--gray);
+}
+
+.arrow {
+  font-size: 1.4rem;
+  opacity: 0.2;
+  transition: opacity 0.3s, color 0.3s;
+}
+
+@media (max-width: 768px) {
+  .section { padding: 6rem 1.5rem; }
+  .item { grid-template-columns: 50px 1fr; }
+  .right { display: none; }
+  .projectTitle { font-size: 1.6rem; }
+}
